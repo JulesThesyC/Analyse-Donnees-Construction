@@ -41,6 +41,9 @@ Projet 1 - Analyse des Données de Construction/
 3. Consulter le rapport : ouvrir `RAPPORT_ANALYSE_CONSTRUCTION.html` dans un navigateur
 
 ## Contact
+
+Souhaitez-vous discuter de ce projet ou des architectures Data Engineering ?  
+👉 N'hésitez pas à me contacter pour échanger sur les cas d'usage et les évolutions possibles.
+
 - **Auteur** — Jules COLONAS
-- **Mail** — jucolonas@gmail.com
-- **Portable** — 07 55 15 67 39
+- **Profil LinkedIn** — **[Jules COLONAS](https://www.linkedin.com/in/julescolonas)**
